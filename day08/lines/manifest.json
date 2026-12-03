@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "zh-b1-day08-s01",
+   "zh": "邻居之间应该互相帮助。",
+   "pinyin": "Línjū zhījiān yīnggāi hùxiāng bāngzhù.",
+   "ar": "الجيران لازم يساعدوا بعض",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "zh-b1-day08-s02",
+   "zh": "在公共场所请保持安静。",
+   "pinyin": "Zài gōnggòng chǎngsuǒ qǐng bǎochí ānjìng.",
+   "ar": "في الأماكن العامة من فضلك خليك هادي",
+   "bytes": 25344
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "zh-b1-day08-s03",
+   "zh": "每个人都应该遵守规则。",
+   "pinyin": "Měi ge rén dōu yīnggāi zūnshǒu guīzé.",
+   "ar": "كل واحد لازم يحترم القوانين",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "zh-b1-day08-s04",
+   "zh": "我们小区有很多志愿者。",
+   "pinyin": "Wǒmen xiǎoqū yǒu hěn duō zhìyuànzhě.",
+   "ar": "في الحي عندنا متطوعين كتير",
+   "bytes": 19968
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "zh-b1-day08-s05",
+   "zh": "他经常参加社区活动。",
+   "pinyin": "Tā jīngcháng cānjiā shèqū huódòng.",
+   "ar": "هو بيشارك في أنشطة الحي كتير",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "zh-b1-day08-s06",
+   "zh": "老人需要大家的关心。",
+   "pinyin": "Lǎorén xūyào dàjiā de guānxīn.",
+   "ar": "كبار السن محتاجين اهتمام الناس",
+   "bytes": 19584
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "zh-b1-day08-s07",
+   "zh": "不同的人有不同的生活方式。",
+   "pinyin": "Bù tóng de rén yǒu bù tóng de shēnghuó fāngshì.",
+   "ar": "الناس المختلفة عندها أساليب حياة مختلفة",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "zh-b1-day08-s08",
+   "zh": "我们要尊重别人的习惯。",
+   "pinyin": "Wǒmen yào zūnzhòng biérén de xíguàn.",
+   "ar": "لازم نحترم عادات الناس",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "zh-b1-day08-s09",
+   "zh": "互相理解很重要。",
+   "pinyin": "Hùxiāng lǐjiě hěn zhòngyào.",
+   "ar": "التفاهم المتبادل مهم",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "zh-b1-day08-s10",
+   "zh": "一个好社会需要每个人的努力。",
+   "pinyin": "Yì ge hǎo shèhuì xūyào měi ge rén de nǔlì.",
+   "ar": "المجتمع الكويس محتاج جهد كل واحد",
+   "bytes": 30144
+  }
+ ]
+}

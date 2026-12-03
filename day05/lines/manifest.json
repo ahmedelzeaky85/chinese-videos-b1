@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "zh-b1-day05-s01",
+   "zh": "现在大家都用手机上网。",
+   "pinyin": "Xiànzài dàjiā dōu yòng shǒujī shàngwǎng.",
+   "ar": "دلوقتي الكل بيستخدم الموبايل للنت",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "zh-b1-day05-s02",
+   "zh": "我每天要看很多电子邮件。",
+   "pinyin": "Wǒ měitiān yào kàn hěn duō diànzi yóujiàn.",
+   "ar": "بقرا إيميلات كتير كل يوم",
+   "bytes": 26688
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "zh-b1-day05-s03",
+   "zh": "请把这个文件下载到电脑里。",
+   "pinyin": "Qǐng bǎ zhège wénjiàn xiàzài dào diànnǎo lǐ.",
+   "ar": "من فضلك نزّل الملف ده على الكمبيوتر",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "zh-b1-day05-s04",
+   "zh": "我的电脑坏了，打不开了。",
+   "pinyin": "Wǒ de diànnǎo huài le, dǎ bùkāi le.",
+   "ar": "الكمبيوتر بتاعي باظ ومش بيفتح",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "zh-b1-day05-s05",
+   "zh": "网上购物又方便又快。",
+   "pinyin": "Wǎngshàng gòuwù yòu fāngbiàn yòu kuài.",
+   "ar": "التسوق أونلاين سهل وسريع",
+   "bytes": 22464
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "zh-b1-day05-s06",
+   "zh": "你要注意保护自己的密码。",
+   "pinyin": "Nǐ yào zhùyì bǎohù zìjǐ de mìmǎ.",
+   "ar": "لازم تحافظ على الباسورد بتاعك",
+   "bytes": 21504
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "zh-b1-day05-s07",
+   "zh": "我在手机上装了一个新软件。",
+   "pinyin": "Wǒ zài shǒujī shàngzhuāng le yì ge xīn ruǎnjiàn.",
+   "ar": "نزلت برنامج جديد على الموبايل",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "zh-b1-day05-s08",
+   "zh": "这个应用可以帮你学外语。",
+   "pinyin": "Zhège yìngyòng kěyǐ bāng nǐ xué wàiyǔ.",
+   "ar": "التطبيق ده يقدر يساعدك تتعلم لغات",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "zh-b1-day05-s09",
+   "zh": "有些人上网的时间太长了。",
+   "pinyin": "Yǒuxiē rén shàngwǎng de shíjiān tài cháng le.",
+   "ar": "في ناس بتقعد على النت وقت طويل جداً",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "zh-b1-day05-s10",
+   "zh": "科技让我们的生活越来越方便。",
+   "pinyin": "Kējì ràng wǒmen de shēnghuó yuèláiyuè fāngbiàn.",
+   "ar": "التكنولوجيا بتخلي حياتنا أسهل وأسهل",
+   "bytes": 23424
+  }
+ ]
+}

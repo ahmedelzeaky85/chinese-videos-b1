@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "zh-b1-day13-s01",
+   "zh": "这个房间比那个大得多。",
+   "pinyin": "Zhège fángjiān bǐ nàge dà de duō.",
+   "ar": "الأوضة دي أكبر من دي بكتير",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "zh-b1-day13-s02",
+   "zh": "他跑得比我快一点儿。",
+   "pinyin": "Tā pǎo de bǐ wǒ kuài yìdiǎnr.",
+   "ar": "هو بيجري أسرع مني شوية",
+   "bytes": 17472
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "zh-b1-day13-s03",
+   "zh": "这是我见过的最漂亮的城市。",
+   "pinyin": "Zhè shì wǒ jiàn guò de zuì piàoliàng de chéngshì.",
+   "ar": "دي أجمل مدينة شفتها",
+   "bytes": 21504
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "zh-b1-day13-s04",
+   "zh": "今年夏天比去年热多了。",
+   "pinyin": "Jīnnián xiàtiān bǐ qùnián rèduō le.",
+   "ar": "صيف السنة دي أسخن من السنة اللي فاتت بكتير",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "zh-b1-day13-s05",
+   "zh": "她的汉语说得跟中国人一样好。",
+   "pinyin": "Tā de hànyǔ shuō de gēn Zhōngguó rén yíyàng hǎo.",
+   "ar": "هي بتتكلم صيني كويس زي الصينيين",
+   "bytes": 22848
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "zh-b1-day13-s06",
+   "zh": "这家酒店不如那家干净。",
+   "pinyin": "Zhèjiā jiǔdiàn bù rú nà jiā gānjìng.",
+   "ar": "الفندق ده مش نضيف زي ده",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "zh-b1-day13-s07",
+   "zh": "越往北走，天气越冷。",
+   "pinyin": "Yuè wǎngběizǒu, tiānqì yuèlěng.",
+   "ar": "كل ما تروح شمال، الجو يبقى أبرد",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "zh-b1-day13-s08",
+   "zh": "这两个手机的价格差不多。",
+   "pinyin": "Zhè liǎng ge shǒujī de jiàgé chàbuduō.",
+   "ar": "سعر الموبايلين تقريباً قريب",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "zh-b1-day13-s09",
+   "zh": "他比以前更自信了。",
+   "pinyin": "Tā bǐ yǐqián gèng zìxìn le.",
+   "ar": "هو بقى واثق أكتر من الأول",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "zh-b1-day13-s10",
+   "zh": "没有什么比家人更重要。",
+   "pinyin": "Méiyǒu shénme bǐ jiārén gèng zhòngyào.",
+   "ar": "مفيش حاجة أهم من الأسرة",
+   "bytes": 19968
+  }
+ ]
+}

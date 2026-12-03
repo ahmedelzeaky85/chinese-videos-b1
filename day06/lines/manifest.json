@@ -1,0 +1,188 @@
+{
+ "level": "b1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "zh-b1-day06-s01",
+   "zh": "欧麦尔，你周末有什么计划吗？",
+   "pinyin": "Ōumàiěr, nǐ zhōumò yǒu shénme jìhuà ma?",
+   "ar": "عمر، عندك خطة في الويك إند؟",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "zh-b1-day06-s02",
+   "zh": "虽然天气很冷，但是我还是想去爬山。",
+   "pinyin": "Suīrán tiānqì hěn lěng, dànshì wǒ háishì xiǎng qù páshān.",
+   "ar": "رغم إن الجو برد، بس لسه عايز أطلع جبل",
+   "bytes": 31872
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "zh-b1-day06-s03",
+   "zh": "如果下雨，你就不去了吗？",
+   "pinyin": "Rúguǒ xiàyǔ, nǐ jiù bú qù le ma?",
+   "ar": "لو مطرت، مش هتروح؟",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "zh-b1-day06-s04",
+   "zh": "如果下雨，我们就在家一起吃饭。",
+   "pinyin": "Rúguǒ xiàyǔ, wǒmen jiù zàijiā yìqǐ chīfàn.",
+   "ar": "لو مطرت، هنفضل في البيت ونتغدى مع بعض",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "zh-b1-day06-s05",
+   "zh": "好主意！你不但会做饭，而且做得很好吃。",
+   "pinyin": "Hǎo zhǔyì! Nǐ bùdàn huì zuòfàn, érqiě zuò de hěn hǎochī.",
+   "ar": "فكرة حلوة! إنت مش بس بتعرف تطبخ، لكن كمان بتطبخ لذيذ",
+   "bytes": 33408
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "zh-b1-day06-s06",
+   "zh": "谢谢。我一边听音乐，一边做饭。",
+   "pinyin": "Xièxie. Wǒ yì biān tīng yīnyuè, yì biān zuòfàn.",
+   "ar": "شكراً. بسمع موسيقى وأنا بطبخ",
+   "bytes": 25152
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "zh-b1-day06-s07",
+   "zh": "我的手机被朋友借走了，我没办法给你打电话。",
+   "pinyin": "Wǒ de shǒujī bèi péngyǒu jiè zǒu le, wǒ méi bànfǎ gěi nǐ dǎ diànhuà.",
+   "ar": "موبايلي صاحبي استلفه، مش هقدر أكلمك",
+   "bytes": 34752
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "zh-b1-day06-s08",
+   "zh": "没关系，我把我的地址发给你。",
+   "pinyin": "Méiguānxì, wǒ bǎ wǒ de dìzhǐ fā gěi nǐ.",
+   "ar": "مفيش مشكلة، هبعتلك عنواني",
+   "bytes": 18624
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "zh-b1-day06-s09",
+   "zh": "这个问题已经被解决了。谢谢你！",
+   "pinyin": "Zhège wèntí yǐjīng bèi jiějué le. Xièxie nǐ!",
+   "ar": "المشكلة اتحلت. شكراً ليك!",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "zh-b1-day06-s10",
+   "zh": "请把门关上，外面很冷。",
+   "pinyin": "Qǐng bǎ mén guānshàng, wàimiàn hěn lěng.",
+   "ar": "من فضلك اقفل الباب، بره برد",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "zh-b1-day06-s11",
+   "zh": "好的。你知道他为什么没来吗？",
+   "pinyin": "Hǎo de. Nǐ zhīdào tā wèishénme méi lái ma?",
+   "ar": "تمام. تعرف هو ليه ما جاش؟",
+   "bytes": 25152
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "zh-b1-day06-s12",
+   "zh": "因为今天下雨，所以他没有出来。",
+   "pinyin": "Yīnwèi jīntiān xiàyǔ, suǒyǐ tā méiyǒu chūlái.",
+   "ar": "عشان النهارده بتمطر، فهو ما خرجش",
+   "bytes": 26688
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "zh-b1-day06-s13",
+   "zh": "在我看来，这个办法不错。你同意吗？",
+   "pinyin": "Zài wǒ kànlái, zhège bànfǎ bùcuò. Nǐ tóngyì ma?",
+   "ar": "في رأيي الطريقة دي كويسة. موافق؟",
+   "bytes": 26688
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "zh-b1-day06-s14",
+   "zh": "我同意你的看法。",
+   "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
+   "ar": "أنا موافق على رأيك",
+   "bytes": 15168
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "zh-b1-day06-s15",
+   "zh": "你对这件事怎么看？",
+   "pinyin": "Nǐ duì zhèjiàn shì zěnme kàn?",
+   "ar": "إيه رأيك في الموضوع ده؟",
+   "bytes": 17088
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "zh-b1-day06-s16",
+   "zh": "说实话，我对这个计划有点儿担心。",
+   "pinyin": "Shuō shíhuà, wǒ duì zhège jìhuà yǒudiǎnr dānxīn.",
+   "ar": "بصراحة، أنا قلقان شوية من الخطة دي",
+   "bytes": 31872
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "zh-b1-day06-s17",
+   "zh": "不管怎么样，我们都要试一试。",
+   "pinyin": "Bù guǎn zěnmeyàng, wǒmen dōu yào shìyīshì.",
+   "ar": "في كل الأحوال، لازم نجرب",
+   "bytes": 21504
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "zh-b1-day06-s18",
+   "zh": "你说得有道理。",
+   "pinyin": "Nǐ shuō de yǒu dàolǐ.",
+   "ar": "كلامك منطقي",
+   "bytes": 12288
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "zh-b1-day06-s19",
+   "zh": "只要你努力，就一定能成功。",
+   "pinyin": "Zhǐyào nǐ nǔlì, jiù yídìng néng chénggōng.",
+   "ar": "طالما بتجتهد، أكيد هتنجح",
+   "bytes": 23808
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "zh-b1-day06-s20",
+   "zh": "谢谢你，莎拉。我也这么觉得。",
+   "pinyin": "Xièxie nǐ, Shālā. Wǒ yě zhème juéde.",
+   "ar": "شكراً يا سارة. أنا كمان شايف كده",
+   "bytes": 21312
+  }
+ ]
+}

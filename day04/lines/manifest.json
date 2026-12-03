@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "zh-b1-day04-s01",
+   "zh": "在我看来，这个办法不错。",
+   "pinyin": "Zài wǒ kànlái, zhège bànfǎ bùcuò.",
+   "ar": "في رأيي الطريقة دي كويسة",
+   "bytes": 19392
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "zh-b1-day04-s02",
+   "zh": "我同意你的看法。",
+   "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
+   "ar": "أنا موافق على رأيك",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "zh-b1-day04-s03",
+   "zh": "我不太同意这个说法。",
+   "pinyin": "Wǒ bú tài tóngyì zhège shuōfǎ.",
+   "ar": "أنا مش موافق قوي على الكلام ده",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "zh-b1-day04-s04",
+   "zh": "你对这件事怎么看？",
+   "pinyin": "Nǐ duì zhèjiàn shì zěnme kàn?",
+   "ar": "إيه رأيك في الموضوع ده؟",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "zh-b1-day04-s05",
+   "zh": "我认为学外语需要每天练习。",
+   "pinyin": "Wǒ rènwéi xué wàiyǔ xūyào měitiān liànxí.",
+   "ar": "أنا شايف إن تعلم اللغات محتاج تمرين كل يوم",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "zh-b1-day04-s06",
+   "zh": "说实话，我更喜欢住在小城市。",
+   "pinyin": "Shuō shíhuà, wǒ gèng xǐhuān zhù zài xiǎo chéngshì.",
+   "ar": "بصراحة أفضل أعيش في مدينة صغيرة",
+   "bytes": 25344
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "zh-b1-day04-s07",
+   "zh": "这只是我个人的想法。",
+   "pinyin": "Zhè zhǐshì wǒ ge rén de xiǎngfǎ.",
+   "ar": "ده مجرد رأيي الشخصي",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "zh-b1-day04-s08",
+   "zh": "你说得有道理。",
+   "pinyin": "Nǐ shuō de yǒu dàolǐ.",
+   "ar": "كلامك منطقي",
+   "bytes": 12672
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "zh-b1-day04-s09",
+   "zh": "我对这个计划有点儿担心。",
+   "pinyin": "Wǒ duì zhège jìhuà yǒudiǎnr dānxīn.",
+   "ar": "أنا قلقان شوية من الخطة دي",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "zh-b1-day04-s10",
+   "zh": "不管怎么样，我们都要试一试。",
+   "pinyin": "Bù guǎn zěnmeyàng, wǒmen dōu yào shìyīshì.",
+   "ar": "في كل الأحوال، لازم نجرب",
+   "bytes": 20352
+  }
+ ]
+}

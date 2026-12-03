@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "zh-b1-day15-s01",
+   "zh": "请把报告在星期五以前发给我。",
+   "pinyin": "Qǐng bǎ bàogào zài xīngqīwǔ yǐqián fāgěi wǒ.",
+   "ar": "من فضلك ابعتلي التقرير قبل الجمعة",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "zh-b1-day15-s02",
+   "zh": "我们下午三点开会，请准时参加。",
+   "pinyin": "Wǒmen xiàwǔ sāndiǎn kāihuì, qǐng zhǔnshí cānjiā.",
+   "ar": "عندنا اجتماع الساعة تلاتة، من فضلك احضر في الميعاد",
+   "bytes": 26304
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "zh-b1-day15-s03",
+   "zh": "关于这个项目，我有一个建议。",
+   "pinyin": "Guānyú zhège xiàngmù, wǒ yǒu yì ge jiànyì.",
+   "ar": "بخصوص المشروع ده، عندي اقتراح",
+   "bytes": 19008
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "zh-b1-day15-s04",
+   "zh": "不好意思，我想请一天假。",
+   "pinyin": "Bù hǎoyìsi, wǒ xiǎng qǐng yì tiān jià.",
+   "ar": "آسف، عايز أخد يوم إجازة",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "zh-b1-day15-s05",
+   "zh": "您的邮件我已经收到了。",
+   "pinyin": "Nín de yóujiàn wǒ yǐjīng shōudào le.",
+   "ar": "استلمت إيميلك",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "zh-b1-day15-s06",
+   "zh": "我会尽快回复您。",
+   "pinyin": "Wǒ huì jǐnkuài huífù nín.",
+   "ar": "هرد عليك بأسرع وقت",
+   "bytes": 17088
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "zh-b1-day15-s07",
+   "zh": "这个任务需要大家一起完成。",
+   "pinyin": "Zhège rènwù xūyào dàjiā yìqǐ wánchéng.",
+   "ar": "المهمة دي محتاجة الكل يخلصها مع بعض",
+   "bytes": 23232
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "zh-b1-day15-s08",
+   "zh": "我们的客户对产品很满意。",
+   "pinyin": "Wǒmen de kèhù duì chǎnpǐn hěn mǎnyì.",
+   "ar": "عملاءنا راضيين عن المنتج",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "zh-b1-day15-s09",
+   "zh": "如果遇到问题，请随时联系我。",
+   "pinyin": "Rúguǒ yùdào wèntí, qǐng suíshí liánxì wǒ.",
+   "ar": "لو قابلتك مشكلة، كلمني في أي وقت",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "zh-b1-day15-s10",
+   "zh": "谢谢大家的支持和帮助。",
+   "pinyin": "Xièxie dàjiā de zhīchí hé bāngzhù.",
+   "ar": "شكراً للكل على الدعم والمساعدة",
+   "bytes": 19584
+  }
+ ]
+}

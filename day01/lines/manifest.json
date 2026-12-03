@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "zh-b1-day01-s01",
+   "zh": "虽然天气很冷，但是我还是去跑步了。",
+   "pinyin": "Suīrán tiānqì hěn lěng, dànshì wǒ háishì qù pǎobù le.",
+   "ar": "رغم إن الجو كان برد، بس برضه رحت أجري",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "zh-b1-day01-s02",
+   "zh": "因为今天下雨，所以我们没有出去。",
+   "pinyin": "Yīnwèi jīntiān xiàyǔ, suǒyǐ wǒmen méiyǒu chūqù.",
+   "ar": "عشان النهارده بتمطر، ماخرجناش",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "zh-b1-day01-s03",
+   "zh": "如果你有时间，我们就一起去吃饭。",
+   "pinyin": "Rúguǒ nǐ yǒu shíjiān, wǒmen jiù yìqǐ qù chīfàn.",
+   "ar": "لو عندك وقت، نروح ناكل مع بعض",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "zh-b1-day01-s04",
+   "zh": "他不但会说英语，而且还会说法语。",
+   "pinyin": "Tā bùdàn huì shuō Yīngyǔ, érqiě hái huì shuō fǎyǔ.",
+   "ar": "هو مش بس بيتكلم إنجليزي، لكن كمان فرنسي",
+   "bytes": 27648
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "zh-b1-day01-s05",
+   "zh": "我一边听音乐，一边做作业。",
+   "pinyin": "Wǒ yì biān tīng yīnyuè, yì biān zuò zuòyè.",
+   "ar": "بسمع موسيقى وأنا بعمل الواجب",
+   "bytes": 28608
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "zh-b1-day01-s06",
+   "zh": "只要你努力，就一定能成功。",
+   "pinyin": "Zhǐyào nǐ nǔlì, jiù yídìng néng chénggōng.",
+   "ar": "طالما بتجتهد، أكيد هتنجح",
+   "bytes": 22272
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "zh-b1-day01-s07",
+   "zh": "我觉得这家餐厅的菜又好吃又便宜。",
+   "pinyin": "Wǒ juéde zhèjiā cāntīng de cài yòu hǎochī yòu piányi.",
+   "ar": "أنا شايف إن أكل المطعم ده لذيذ ورخيص",
+   "bytes": 31104
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "zh-b1-day01-s08",
+   "zh": "你知道他为什么没来吗？",
+   "pinyin": "Nǐ zhīdào tā wèishénme méi lái ma?",
+   "ar": "تعرف ليه هو ما جاش؟",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "zh-b1-day01-s09",
+   "zh": "等我到了，我就给你打电话。",
+   "pinyin": "Děng wǒ dào le, wǒ jiù gěi nǐ dǎ diànhuà.",
+   "ar": "لما أوصل هكلمك",
+   "bytes": 18432
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "zh-b1-day01-s10",
+   "zh": "不管多忙，我每天都锻炼身体。",
+   "pinyin": "Bù guǎn duōmáng, wǒ měitiān dōu duànliàn shēntǐ.",
+   "ar": "مهما كنت مشغول، بتمرن كل يوم",
+   "bytes": 23808
+  }
+ ]
+}
