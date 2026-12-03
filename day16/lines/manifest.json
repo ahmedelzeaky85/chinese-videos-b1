@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "zh-b1-day16-s01",
+   "zh": "这个广告做得很有意思。",
+   "pinyin": "Zhège guǎnggào zuò de hěn yǒuyìsi.",
+   "ar": "الإعلان ده معمول بشكل ممتع",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "zh-b1-day16-s02",
+   "zh": "商店正在打折，所有东西都半价。",
+   "pinyin": "Shāngdiàn zhèngzài dǎzhé, suǒyǒu dōngxī dōu bànjià.",
+   "ar": "المحل عليه تخفيضات وكل حاجة بنص السعر",
+   "bytes": 27264
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "zh-b1-day16-s03",
+   "zh": "买一送一，真划算！",
+   "pinyin": "Mǎiyī sòngyī, zhēn huásuàn!",
+   "ar": "اشتري واحد وخد واحد مجاناً، صفقة حلوة!",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "zh-b1-day16-s04",
+   "zh": "我买东西以前，总是先比较价格。",
+   "pinyin": "Wǒ mǎi dōngxī yǐqián, zǒngshì xiān bǐjiào jiàgé.",
+   "ar": "قبل ما أشتري، دايماً بقارن الأسعار",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "zh-b1-day16-s05",
+   "zh": "网上的评价对我很有帮助。",
+   "pinyin": "Wǎngshàng de píngjià duì wǒ hěn yǒu bāngzhù.",
+   "ar": "التقييمات على النت بتساعدني",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "zh-b1-day16-s06",
+   "zh": "不要因为便宜就乱买东西。",
+   "pinyin": "Búyào yīnwèi piányi jiù luàn mǎi dōngxī.",
+   "ar": "ما تشتريش أي حاجة بس عشان رخيصة",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "zh-b1-day16-s07",
+   "zh": "很多人喜欢用手机付款。",
+   "pinyin": "Hěn duō rén xǐhuān yòng shǒujī fùkuǎn.",
+   "ar": "ناس كتير بتحب الدفع بالموبايل",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "zh-b1-day16-s08",
+   "zh": "这个牌子的质量很好。",
+   "pinyin": "Zhège páizi de zhìliàng hěn hǎo.",
+   "ar": "جودة الماركة دي كويسة جداً",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "zh-b1-day16-s09",
+   "zh": "我只买我真正需要的东西。",
+   "pinyin": "Wǒ zhǐ mǎi wǒ zhēnzhèng xūyào de dōngxī.",
+   "ar": "أنا بشتري بس اللي محتاجه فعلاً",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "zh-b1-day16-s10",
+   "zh": "广告有时候会让人买不需要的东西。",
+   "pinyin": "Guǎnggào yǒushíhòu huì ràng rén mǎi bù xūyào de dōngxī.",
+   "ar": "الإعلانات أحياناً بتخلي الناس تشتري حاجات مش محتاجينها",
+   "bytes": 28224
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "zh-b1-day20-s01",
+   "zh": "保护环境是每个人的责任。",
+   "pinyin": "Bǎohù huánjìng shì měi ge rén de zérèn.",
+   "ar": "حماية البيئة مسؤولية كل واحد",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "zh-b1-day20-s02",
+   "zh": "城市里的空气污染越来越严重。",
+   "pinyin": "Chéngshì lǐ de kōngqì wūrǎn yuèláiyuè yánzhòng.",
+   "ar": "تلوث الهوا في المدن بيزيد",
+   "bytes": 26688
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "zh-b1-day20-s03",
+   "zh": "我们应该少用塑料袋。",
+   "pinyin": "Wǒmen yīnggāi shǎo yòng sùliàodài.",
+   "ar": "المفروض نستخدم أكياس بلاستيك أقل",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "zh-b1-day20-s04",
+   "zh": "出门的时候，我尽量坐公共交通。",
+   "pinyin": "Chūmén de shíhòu, wǒ jǐnliàng zuò gōnggòng jiāotōng.",
+   "ar": "لما بخرج، بحاول أركب مواصلات عامة",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "zh-b1-day20-s05",
+   "zh": "垃圾要分类，不能乱扔。",
+   "pinyin": "Lājī yào fēnlèi, bùnéng luàn rēng.",
+   "ar": "الزبالة لازم تتفرز وما تترميش عشوائي",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "zh-b1-day20-s06",
+   "zh": "节约用水和用电很重要。",
+   "pinyin": "Jiéyuē yòngshuǐ hé yòngdiàn hěn zhòngyào.",
+   "ar": "توفير المياه والكهربا مهم",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "zh-b1-day20-s07",
+   "zh": "气候变化影响了很多地方。",
+   "pinyin": "Qìhòu biànhuà yǐngxiǎng le hěn duō dìfāng.",
+   "ar": "تغير المناخ أثّر على أماكن كتير",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "zh-b1-day20-s08",
+   "zh": "多种树对环境有好处。",
+   "pinyin": "Duō zhòng shù duì huánjìng yǒu hǎochù.",
+   "ar": "زراعة الشجر مفيدة للبيئة",
+   "bytes": 20928
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "zh-b1-day20-s09",
+   "zh": "这条河以前很干净，现在被污染了。",
+   "pinyin": "Zhètiáo hé yǐqián hěn gānjìng, xiànzài bèi wūrǎn le.",
+   "ar": "النهر ده كان نضيف زمان وبقى ملوث",
+   "bytes": 32064
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "zh-b1-day20-s10",
+   "zh": "只要大家一起努力，环境就会变好。",
+   "pinyin": "Zhǐyào dàjiā yìqǐ nǔlì, huánjìng jiù huì biànhǎo.",
+   "ar": "طالما الكل بيجتهد، البيئة هتتحسن",
+   "bytes": 27072
+  }
+ ]
+}

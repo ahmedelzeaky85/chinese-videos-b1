@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "zh-b1-day25-s01",
+   "zh": "中国有五千年的历史。",
+   "pinyin": "Zhōngguó yǒu wǔqiānnián de lìshǐ.",
+   "ar": "الصين عندها خمسة آلاف سنة تاريخ",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "zh-b1-day25-s02",
+   "zh": "长城是世界上最有名的建筑之一。",
+   "pinyin": "Chángchéng shì shìjiè shàng zuì yǒumíng de jiànzhù zhīyī.",
+   "ar": "سور الصين من أشهر المباني في العالم",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "zh-b1-day25-s03",
+   "zh": "历史让我们了解过去。",
+   "pinyin": "Lìshǐ ràng wǒmen liǎojiě guòqù.",
+   "ar": "التاريخ بيعرفنا بالماضي",
+   "bytes": 20352
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "zh-b1-day25-s04",
+   "zh": "我爷爷常常给我讲以前的故事。",
+   "pinyin": "Wǒ yéyé chángcháng gěi wǒ jiǎng yǐqián de gùshì.",
+   "ar": "جدي بيحكيلي قصص زمان",
+   "bytes": 23424
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "zh-b1-day25-s05",
+   "zh": "这张老照片是五十年前拍的。",
+   "pinyin": "Zhèzhāng lǎozhàopiān shì wǔshínián qián pāi de.",
+   "ar": "الصورة القديمة دي اتصورت من خمسين سنة",
+   "bytes": 24768
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "zh-b1-day25-s06",
+   "zh": "我们不应该忘记过去的教训。",
+   "pinyin": "Wǒmen bù yīnggāi wàngjì guòqù de jiàoxùn.",
+   "ar": "ما ينفعش ننسى دروس الماضي",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "zh-b1-day25-s07",
+   "zh": "这座古城保存得非常好。",
+   "pinyin": "Zhèzuò gǔchéng bǎocún de fēicháng hǎo.",
+   "ar": "المدينة القديمة دي محفوظة كويس جداً",
+   "bytes": 22848
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "zh-b1-day25-s08",
+   "zh": "每个人都有难忘的回忆。",
+   "pinyin": "Měi ge rén dōu yǒu nánwàng de huíyì.",
+   "ar": "كل واحد عنده ذكريات ما تتنسيش",
+   "bytes": 21504
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "zh-b1-day25-s09",
+   "zh": "他把自己的经历写成了一本书。",
+   "pinyin": "Tā bǎ zìjǐ de jīnglì xiěchéng le yì běnshū.",
+   "ar": "هو كتب تجربته في كتاب",
+   "bytes": 27264
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "zh-b1-day25-s10",
+   "zh": "过去的事情永远不会消失。",
+   "pinyin": "Guòqù de shìqíng yǒngyuǎn bú huì xiāoshī.",
+   "ar": "اللي فات عمره ما بيختفي",
+   "bytes": 23808
+  }
+ ]
+}

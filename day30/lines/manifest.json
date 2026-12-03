@@ -1,0 +1,1160 @@
+{
+ "level": "b1",
+ "day": 30,
+ "count": 128,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "zh-b1-day30r-001",
+   "zh": "欢迎来到本级别的大复习。",
+   "pinyin": "Huānyíng láidào běn jíbié de dà fùxí.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 25344
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "zh-b1-day30r-002",
+   "zh": "我们一起复习每天最重要的句子。",
+   "pinyin": "Wǒmen yìqǐ fùxí měitiān zuì zhòngyào de jùzi.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "zh-b1-day30r-003",
+   "zh": "第一天：复句。",
+   "pinyin": "Dì-yī tiān: fùjù.",
+   "ar": "اليوم 1 : الجمل المركبة",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "zh-b1-day30r-004",
+   "zh": "因为今天下雨，所以我们没有出去。",
+   "pinyin": "Yīnwèi jīntiān xiàyǔ, suǒyǐ wǒmen méiyǒu chūqù.",
+   "ar": "عشان النهارده بتمطر، ماخرجناش",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "zh-b1-day30r-005",
+   "zh": "只要你努力，就一定能成功。",
+   "pinyin": "Zhǐyào nǐ nǔlì, jiù yídìng néng chénggōng.",
+   "ar": "طالما بتجتهد، أكيد هتنجح",
+   "bytes": 23232
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "zh-b1-day30r-006",
+   "zh": "等我到了，我就给你打电话。",
+   "pinyin": "Děng wǒ dào le, wǒ jiù gěi nǐ dǎ diànhuà.",
+   "ar": "لما أوصل هكلمك",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "zh-b1-day30r-007",
+   "zh": "他不但会说英语，而且还会说法语。",
+   "pinyin": "Tā bùdàn huì shuō Yīngyǔ, érqiě hái huì shuō fǎyǔ.",
+   "ar": "هو مش بس بيتكلم إنجليزي، لكن كمان فرنسي",
+   "bytes": 33408
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "zh-b1-day30r-008",
+   "zh": "第二天：被动句。",
+   "pinyin": "Dì èrtiān: bèidòng jù.",
+   "ar": "اليوم 2 : المبني للمجهول",
+   "bytes": 18048
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "zh-b1-day30r-009",
+   "zh": "这本书是一位老师写的。",
+   "pinyin": "Zhè běnshū shì yí wèi lǎoshī xiě de.",
+   "ar": "الكتاب ده كتبه مدرس",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "zh-b1-day30r-010",
+   "zh": "他被公司派到北京工作。",
+   "pinyin": "Tā bèi gōngsī pài dào Běijīng gōngzuò.",
+   "ar": "الشركة بعتته يشتغل في بكين",
+   "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "zh-b1-day30r-011",
+   "zh": "我的自行车被朋友骑坏了。",
+   "pinyin": "Wǒ de zìxíngchē bèi péngyǒu qíhuài le.",
+   "ar": "عجلتي صاحبي بوّظها",
+   "bytes": 25152
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "zh-b1-day30r-012",
+   "zh": "钱包被小偷偷走了。",
+   "pinyin": "Qiánbāo bèi xiǎo tōutōu zǒu le.",
+   "ar": "المحفظة اتسرقت من حرامي",
+   "bytes": 20928
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "zh-b1-day30r-013",
+   "zh": "第三天：把字句。",
+   "pinyin": "Dì sāntiān: bǎ zìjù.",
+   "ar": "اليوم 3 : جملة 把",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "zh-b1-day30r-014",
+   "zh": "我把作业做完了。",
+   "pinyin": "Wǒ bǎ zuòyè zuò wán le.",
+   "ar": "خلصت الواجب",
+   "bytes": 15744
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "zh-b1-day30r-015",
+   "zh": "请把声音关小一点儿。",
+   "pinyin": "Qǐng bǎ shēngyīn guānxiǎo yìdiǎnr.",
+   "ar": "من فضلك وطّي الصوت شوية",
+   "bytes": 18048
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "zh-b1-day30r-016",
+   "zh": "我想把这些钱存起来。",
+   "pinyin": "Wǒ xiǎng bǎ zhèxiē qiáncún qǐlái.",
+   "ar": "عايز أحوش الفلوس دي",
+   "bytes": 18432
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "zh-b1-day30r-017",
+   "zh": "你把那本书拿给我。",
+   "pinyin": "Nǐ bǎ nàběnshū nágěi wǒ.",
+   "ar": "هاتلي الكتاب ده",
+   "bytes": 17664
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "zh-b1-day30r-018",
+   "zh": "第四天：说出看法。",
+   "pinyin": "Dì sìtiān: shuōchū kànfǎ.",
+   "ar": "اليوم 4 : التعبير عن الرأي",
+   "bytes": 20544
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "zh-b1-day30r-019",
+   "zh": "我同意你的看法。",
+   "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
+   "ar": "أنا موافق على رأيك",
+   "bytes": 17088
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "zh-b1-day30r-020",
+   "zh": "说实话，我更喜欢住在小城市。",
+   "pinyin": "Shuō shíhuà, wǒ gèng xǐhuān zhù zài xiǎo chéngshì.",
+   "ar": "بصراحة أفضل أعيش في مدينة صغيرة",
+   "bytes": 28224
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "zh-b1-day30r-021",
+   "zh": "我对这个计划有点儿担心。",
+   "pinyin": "Wǒ duì zhège jìhuà yǒudiǎnr dānxīn.",
+   "ar": "أنا قلقان شوية من الخطة دي",
+   "bytes": 20928
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "zh-b1-day30r-022",
+   "zh": "你对这件事怎么看？",
+   "pinyin": "Nǐ duì zhèjiàn shì zěnme kàn?",
+   "ar": "إيه رأيك في الموضوع ده؟",
+   "bytes": 18432
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "zh-b1-day30r-023",
+   "zh": "第五天：网络和科技。",
+   "pinyin": "Dì wǔtiān: wǎngluò hé kējì.",
+   "ar": "اليوم 5 : الإنترنت والتكنولوجيا",
+   "bytes": 25728
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "zh-b1-day30r-024",
+   "zh": "我每天要看很多电子邮件。",
+   "pinyin": "Wǒ měitiān yào kàn hěn duō diànzi yóujiàn.",
+   "ar": "بقرا إيميلات كتير كل يوم",
+   "bytes": 21504
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "zh-b1-day30r-025",
+   "zh": "你要注意保护自己的密码。",
+   "pinyin": "Nǐ yào zhùyì bǎohù zìjǐ de mìmǎ.",
+   "ar": "لازم تحافظ على الباسورد بتاعك",
+   "bytes": 20544
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "zh-b1-day30r-026",
+   "zh": "有些人上网的时间太长了。",
+   "pinyin": "Yǒuxiē rén shàngwǎng de shíjiān tài cháng le.",
+   "ar": "في ناس بتقعد على النت وقت طويل جداً",
+   "bytes": 21504
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "zh-b1-day30r-027",
+   "zh": "我的电脑坏了，打不开了。",
+   "pinyin": "Wǒ de diànnǎo huài le, dǎ bùkāi le.",
+   "ar": "الكمبيوتر بتاعي باظ ومش بيفتح",
+   "bytes": 24192
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "zh-b1-day30r-028",
+   "zh": "第七天：投诉和退货。",
+   "pinyin": "Dì qītiān: tóusù hé tuìhuò.",
+   "ar": "اليوم 7 : الشكاوى والإرجاع",
+   "bytes": 26304
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "zh-b1-day30r-029",
+   "zh": "这件衣服的颜色和网上的不一样。",
+   "pinyin": "Zhèjiàn yīfú de yánsè hé wǎngshàng de bù yíyàng.",
+   "ar": "لون القميص مش زي اللي على النت",
+   "bytes": 22848
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "zh-b1-day30r-030",
+   "zh": "你有发票吗？",
+   "pinyin": "Nǐ yǒu fāpiào ma?",
+   "ar": "معاك الفاتورة؟",
+   "bytes": 18432
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "zh-b1-day30r-031",
+   "zh": "我要见你们的经理。",
+   "pinyin": "Wǒ yào jiàn nǐmen de jīnglǐ.",
+   "ar": "عايز أقابل المدير",
+   "bytes": 15552
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "zh-b1-day30r-032",
+   "zh": "我买的东西坏了。",
+   "pinyin": "Wǒ mǎi de dōngxī huài le.",
+   "ar": "الحاجة اللي اشتريتها باظت",
+   "bytes": 16128
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "zh-b1-day30r-033",
+   "zh": "第八天：社会与共同生活。",
+   "pinyin": "Dì bātiān: shèhuì yǔ gòngtóng shēnghuó.",
+   "ar": "اليوم 8 : المجتمع والحياة المشتركة",
+   "bytes": 29952
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "zh-b1-day30r-034",
+   "zh": "在公共场所请保持安静。",
+   "pinyin": "Zài gōnggòng chǎngsuǒ qǐng bǎochí ānjìng.",
+   "ar": "في الأماكن العامة من فضلك خليك هادي",
+   "bytes": 24192
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "zh-b1-day30r-035",
+   "zh": "老人需要大家的关心。",
+   "pinyin": "Lǎorén xūyào dàjiā de guānxīn.",
+   "ar": "كبار السن محتاجين اهتمام الناس",
+   "bytes": 21504
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "zh-b1-day30r-036",
+   "zh": "互相理解很重要。",
+   "pinyin": "Hùxiāng lǐjiě hěn zhòngyào.",
+   "ar": "التفاهم المتبادل مهم",
+   "bytes": 17472
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "zh-b1-day30r-037",
+   "zh": "我们小区有很多志愿者。",
+   "pinyin": "Wǒmen xiǎoqū yǒu hěn duō zhìyuànzhě.",
+   "ar": "في الحي عندنا متطوعين كتير",
+   "bytes": 20928
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "zh-b1-day30r-038",
+   "zh": "第九天：讲故事。",
+   "pinyin": "Dì jiǔtiān: jiǎnggùshì.",
+   "ar": "اليوم 9 : سرد الأحداث",
+   "bytes": 20544
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "zh-b1-day30r-039",
+   "zh": "那天早上我起得很晚。",
+   "pinyin": "Nàtiān zǎoshàng wǒ qǐ de hěn wǎn.",
+   "ar": "الصبح ده صحيت متأخر",
+   "bytes": 19968
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "zh-b1-day30r-040",
+   "zh": "我们聊了很久，结果迟到了。",
+   "pinyin": "Wǒmen liáo le hěn jiǔ, jiéguǒ chídào le.",
+   "ar": "اتكلمنا كتير وفي الآخر اتأخرت",
+   "bytes": 24768
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "zh-b1-day30r-041",
+   "zh": "最后大家都笑了。",
+   "pinyin": "Zuìhòu dàjiā dōu xiào le.",
+   "ar": "في الآخر الكل ضحك",
+   "bytes": 16704
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "zh-b1-day30r-042",
+   "zh": "后来我只好打车去公司。",
+   "pinyin": "Hòulái wǒ zhǐhǎo dǎchē qù gōngsī.",
+   "ar": "بعدين اضطريت آخد تاكسي للشغل",
+   "bytes": 23424
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "zh-b1-day30r-043",
+   "zh": "第十天：旅行和预订。",
+   "pinyin": "Dì shítiān: lǚxíng hé yùdìng.",
+   "ar": "اليوم 10 : السفر والحجوزات",
+   "bytes": 26688
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "zh-b1-day30r-044",
+   "zh": "请问有没有靠窗的座位？",
+   "pinyin": "Qǐngwèn yǒu méiyǒu kàochuāng de zuòwèi?",
+   "ar": "لو سمحت، في كرسي جنب الشباك؟",
+   "bytes": 20544
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "zh-b1-day30r-045",
+   "zh": "请把预订确认发到我的邮箱。",
+   "pinyin": "Qǐng bǎ yùdìng quèrèn fādào wǒ de yóuxiāng.",
+   "ar": "من فضلك ابعت تأكيد الحجز على إيميلي",
+   "bytes": 21504
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "zh-b1-day30r-046",
+   "zh": "旅行的时候要注意安全。",
+   "pinyin": "Lǚxíng de shíhòu yào zhùyì ānquán.",
+   "ar": "لازم تاخد بالك من الأمان وقت السفر",
+   "bytes": 17472
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "zh-b1-day30r-047",
+   "zh": "酒店包括早饭吗？",
+   "pinyin": "Jiǔdiàn bāokuò zǎofàn ma?",
+   "ar": "الفندق شامل الفطار؟",
+   "bytes": 15552
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "zh-b1-day30r-048",
+   "zh": "第十一天：健康和运动。",
+   "pinyin": "Dì shí yì tiān: jiànkāng hé yùndòng.",
+   "ar": "اليوم 11 : الصحة والرياضة",
+   "bytes": 27648
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "zh-b1-day30r-049",
+   "zh": "医生建议我少吃油腻的东西。",
+   "pinyin": "Yīshēng jiànyì wǒ shǎo chī yóunì de dōngxī.",
+   "ar": "الدكتور نصحني آكل دهون أقل",
+   "bytes": 21888
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "zh-b1-day30r-050",
+   "zh": "多吃蔬菜和水果很重要。",
+   "pinyin": "Duō chī shūcài hé shuǐguǒ hěn zhòngyào.",
+   "ar": "أكل خضار وفاكهة مهم",
+   "bytes": 21504
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "zh-b1-day30r-051",
+   "zh": "你应该定期去检查身体。",
+   "pinyin": "Nǐ yīnggāi dìngqī qù jiǎnchá shēntǐ.",
+   "ar": "المفروض تعمل كشف دوري",
+   "bytes": 20544
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "zh-b1-day30r-052",
+   "zh": "睡眠不足对身体不好。",
+   "pinyin": "Shuìmián bùzú duì shēntǐ bùhǎo.",
+   "ar": "قلة النوم مش كويسة للجسم",
+   "bytes": 21504
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "zh-b1-day30r-053",
+   "zh": "第十三天：形容词和比较。",
+   "pinyin": "Dì shísāntiān: xíngróngcí hé bǐjiào.",
+   "ar": "اليوم 13 : الصفات والمقارنات",
+   "bytes": 28224
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "zh-b1-day30r-054",
+   "zh": "他跑得比我快一点儿。",
+   "pinyin": "Tā pǎo de bǐ wǒ kuài yìdiǎnr.",
+   "ar": "هو بيجري أسرع مني شوية",
+   "bytes": 16512
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "zh-b1-day30r-055",
+   "zh": "这家酒店不如那家干净。",
+   "pinyin": "Zhèjiā jiǔdiàn bù rú nà jiā gānjìng.",
+   "ar": "الفندق ده مش نضيف زي ده",
+   "bytes": 23232
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "zh-b1-day30r-056",
+   "zh": "他比以前更自信了。",
+   "pinyin": "Tā bǐ yǐqián gèng zìxìn le.",
+   "ar": "هو بقى واثق أكتر من الأول",
+   "bytes": 19584
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "zh-b1-day30r-057",
+   "zh": "今年夏天比去年热多了。",
+   "pinyin": "Jīnnián xiàtiān bǐ qùnián rèduō le.",
+   "ar": "صيف السنة دي أسخن من السنة اللي فاتت بكتير",
+   "bytes": 25152
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "zh-b1-day30r-058",
+   "zh": "第十四天：成语和俗语。",
+   "pinyin": "Dì shísìtiān: chéngyǔ hé súyǔ.",
+   "ar": "اليوم 14 : التعبيرات الاصطلاحية",
+   "bytes": 26304
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "zh-b1-day30r-059",
+   "zh": "三个臭皮匠，顶个诸葛亮。",
+   "pinyin": "Sān ge chòu píjiàng, dǐng ge Zhūgě Liàng.",
+   "ar": "اتنين أحسن من واحد",
+   "bytes": 21312
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "zh-b1-day30r-060",
+   "zh": "别着急，慢慢来。",
+   "pinyin": "Biézháojí, mànmànlái.",
+   "ar": "ما تستعجلش، براحة",
+   "bytes": 17472
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "zh-b1-day30r-061",
+   "zh": "今天的会议让我头疼。",
+   "pinyin": "Jīntiān de huìyì ràng wǒ tóuténg.",
+   "ar": "اجتماع النهارده صدّعني",
+   "bytes": 20352
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "zh-b1-day30r-062",
+   "zh": "有志者事竟成。",
+   "pinyin": "Yǒu zhìzhě shì jìng chéng.",
+   "ar": "اللي عنده عزيمة هيوصل",
+   "bytes": 21504
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "zh-b1-day30r-063",
+   "zh": "第十五天：工作沟通。",
+   "pinyin": "Dì shíwǔtiān: gōngzuò gōutōng.",
+   "ar": "اليوم 15 : التواصل في العمل",
+   "bytes": 21504
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "zh-b1-day30r-064",
+   "zh": "我们下午三点开会，请准时参加。",
+   "pinyin": "Wǒmen xiàwǔ sāndiǎn kāihuì, qǐng zhǔnshí cānjiā.",
+   "ar": "عندنا اجتماع الساعة تلاتة، من فضلك احضر في الميعاد",
+   "bytes": 25728
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "zh-b1-day30r-065",
+   "zh": "我会尽快回复您。",
+   "pinyin": "Wǒ huì jǐnkuài huífù nín.",
+   "ar": "هرد عليك بأسرع وقت",
+   "bytes": 14208
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "zh-b1-day30r-066",
+   "zh": "如果遇到问题，请随时联系我。",
+   "pinyin": "Rúguǒ yùdào wèntí, qǐng suíshí liánxì wǒ.",
+   "ar": "لو قابلتك مشكلة، كلمني في أي وقت",
+   "bytes": 25728
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "zh-b1-day30r-067",
+   "zh": "不好意思，我想请一天假。",
+   "pinyin": "Bù hǎoyìsi, wǒ xiǎng qǐng yì tiān jià.",
+   "ar": "آسف، عايز أخد يوم إجازة",
+   "bytes": 20928
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "zh-b1-day30r-068",
+   "zh": "第十六天：广告和消费。",
+   "pinyin": "Dì shíliù tiān: guǎnggào hé xiāofèi.",
+   "ar": "اليوم 16 : الإعلان والاستهلاك",
+   "bytes": 24384
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "zh-b1-day30r-069",
+   "zh": "商店正在打折，所有东西都半价。",
+   "pinyin": "Shāngdiàn zhèngzài dǎzhé, suǒyǒu dōngxī dōu bànjià.",
+   "ar": "المحل عليه تخفيضات وكل حاجة بنص السعر",
+   "bytes": 26304
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "zh-b1-day30r-070",
+   "zh": "不要因为便宜就乱买东西。",
+   "pinyin": "Búyào yīnwèi piányi jiù luàn mǎi dōngxī.",
+   "ar": "ما تشتريش أي حاجة بس عشان رخيصة",
+   "bytes": 22272
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "zh-b1-day30r-071",
+   "zh": "我只买我真正需要的东西。",
+   "pinyin": "Wǒ zhǐ mǎi wǒ zhēnzhèng xūyào de dōngxī.",
+   "ar": "أنا بشتري بس اللي محتاجه فعلاً",
+   "bytes": 26112
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "zh-b1-day30r-072",
+   "zh": "我买东西以前，总是先比较价格。",
+   "pinyin": "Wǒ mǎi dōngxī yǐqián, zǒngshì xiān bǐjiào jiàgé.",
+   "ar": "قبل ما أشتري، دايماً بقارن الأسعار",
+   "bytes": 26304
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "zh-b1-day30r-073",
+   "zh": "第十七天：文化与艺术。",
+   "pinyin": "Dì shíqī tiān: wénhuà yǔ yìshù.",
+   "ar": "اليوم 17 : الثقافة والفنون",
+   "bytes": 28608
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "zh-b1-day30r-074",
+   "zh": "这个周末有一场音乐会。",
+   "pinyin": "Zhège zhōumò yǒu yì chǎng yīnyuèhuì.",
+   "ar": "في الويك إند ده في حفلة موسيقية",
+   "bytes": 22272
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "zh-b1-day30r-075",
+   "zh": "这本小说是一位有名的作家写的。",
+   "pinyin": "Zhèběn xiǎoshuō shì yí wèi yǒumíng de zuòjiā xiě de.",
+   "ar": "الرواية دي كتبها كاتب مشهور",
+   "bytes": 29568
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "zh-b1-day30r-076",
+   "zh": "参观博物馆可以了解历史。",
+   "pinyin": "Cānguān bówùguǎn kěyǐ liǎojiě lìshǐ.",
+   "ar": "زيارة المتحف بتعرفك على التاريخ",
+   "bytes": 23232
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "zh-b1-day30r-077",
+   "zh": "我昨天看了一部很感人的电影。",
+   "pinyin": "Wǒ zuótiān kàn le yí bù hěn gǎnrén de diànyǐng.",
+   "ar": "شفت فيلم مؤثر جداً إمبارح",
+   "bytes": 25152
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "zh-b1-day30r-078",
+   "zh": "第十九天：学习和研究。",
+   "pinyin": "Dì shíjiǔ tiān: xuéxí hé yánjiū.",
+   "ar": "اليوم 19 : الدراسة والبحث",
+   "bytes": 28032
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "zh-b1-day30r-079",
+   "zh": "为了写论文，我看了很多资料。",
+   "pinyin": "Wèi le xiě lùnwén, wǒ kàn le hěn duō zīliào.",
+   "ar": "عشان أكتب البحث، قريت مصادر كتير",
+   "bytes": 25728
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "zh-b1-day30r-080",
+   "zh": "学习的时候不要一直看手机。",
+   "pinyin": "Xuéxí de shíhòu búyào yìzhí kàn shǒujī.",
+   "ar": "وأنت بتذاكر ما تفضلش تبص في الموبايل",
+   "bytes": 24768
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "zh-b1-day30r-081",
+   "zh": "他的成绩一直很好。",
+   "pinyin": "Tā de chéngjì yìzhí hěn hǎo.",
+   "ar": "درجاته كويسة على طول",
+   "bytes": 17664
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "zh-b1-day30r-082",
+   "zh": "这个研究需要花很长时间。",
+   "pinyin": "Zhège yánjiū xūyào huā hěn cháng shíjiān.",
+   "ar": "البحث ده هياخد وقت طويل",
+   "bytes": 22848
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "zh-b1-day30r-083",
+   "zh": "第二十天：环境。",
+   "pinyin": "Dì èr shítiān: huánjìng.",
+   "ar": "اليوم 20 : البيئة",
+   "bytes": 20928
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "zh-b1-day30r-084",
+   "zh": "城市里的空气污染越来越严重。",
+   "pinyin": "Chéngshì lǐ de kōngqì wūrǎn yuèláiyuè yánzhòng.",
+   "ar": "تلوث الهوا في المدن بيزيد",
+   "bytes": 24768
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "zh-b1-day30r-085",
+   "zh": "节约用水和用电很重要。",
+   "pinyin": "Jiéyuē yòngshuǐ hé yòngdiàn hěn zhòngyào.",
+   "ar": "توفير المياه والكهربا مهم",
+   "bytes": 24768
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "zh-b1-day30r-086",
+   "zh": "这条河以前很干净，现在被污染了。",
+   "pinyin": "Zhètiáo hé yǐqián hěn gānjìng, xiànzài bèi wūrǎn le.",
+   "ar": "النهر ده كان نضيف زمان وبقى ملوث",
+   "bytes": 28608
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "zh-b1-day30r-087",
+   "zh": "出门的时候，我尽量坐公共交通。",
+   "pinyin": "Chūmén de shíhòu, wǒ jǐnliàng zuò gōnggòng jiāotōng.",
+   "ar": "لما بخرج، بحاول أركب مواصلات عامة",
+   "bytes": 24768
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "zh-b1-day30r-088",
+   "zh": "第二十一天：钱和银行。",
+   "pinyin": "Dì èrshí yì tiān: qián hé yínháng.",
+   "ar": "اليوم 21 : المال والبنوك",
+   "bytes": 26688
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "zh-b1-day30r-089",
+   "zh": "你可以在手机上查余额。",
+   "pinyin": "Nǐ kěyǐ zài shǒujī shàngchá yúé.",
+   "ar": "تقدر تشوف رصيدك على الموبايل",
+   "bytes": 19392
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "zh-b1-day30r-090",
+   "zh": "买房子需要很多钱。",
+   "pinyin": "Mǎi fángzi xūyào hěn duō qián.",
+   "ar": "شراء شقة محتاج فلوس كتير",
+   "bytes": 22464
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "zh-b1-day30r-091",
+   "zh": "请问汇率是多少？",
+   "pinyin": "Qǐngwèn huìlǜ shì duōshǎo?",
+   "ar": "لو سمحت، سعر الصرف كام؟",
+   "bytes": 17088
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "zh-b1-day30r-092",
+   "zh": "这个月我花的钱太多了。",
+   "pinyin": "Zhège yuè wǒ huā de qián tài duō le.",
+   "ar": "صرفت فلوس كتير الشهر ده",
+   "bytes": 22272
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "zh-b1-day30r-093",
+   "zh": "第二十二天：人际关系和友谊。",
+   "pinyin": "Dì èrshíèr tiān: rénjì guānxì hé yǒuyì.",
+   "ar": "اليوم 22 : العلاقات والصداقة",
+   "bytes": 32448
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "zh-b1-day30r-094",
+   "zh": "我们已经认识十年了。",
+   "pinyin": "Wǒmen yǐjīng rènshí shínián le.",
+   "ar": "إحنا نعرف بعض من عشر سنين",
+   "bytes": 17472
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "zh-b1-day30r-095",
+   "zh": "她是一个很会照顾别人的人。",
+   "pinyin": "Tā shì yì ge hěn huì zhàogù biérén de rén.",
+   "ar": "هي شخص بيعرف يراعي الناس",
+   "bytes": 20928
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "zh-b1-day30r-096",
+   "zh": "我很珍惜我们的友谊。",
+   "pinyin": "Wǒ hěn zhēnxī wǒmen de yǒuyì.",
+   "ar": "أنا بقدّر صداقتنا",
+   "bytes": 20352
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "zh-b1-day30r-097",
+   "zh": "有时候朋友之间也会有矛盾。",
+   "pinyin": "Yǒushíhòu péngyǒu zhījiān yě huì yǒu máodùn.",
+   "ar": "أحياناً بتحصل خلافات بين الأصدقاء",
+   "bytes": 25344
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "zh-b1-day30r-098",
+   "zh": "第二十三天：城市和农村。",
+   "pinyin": "Dì èrshísān tiān: chéngshì hé nóngcūn.",
+   "ar": "اليوم 23 : المدينة والريف",
+   "bytes": 27648
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "zh-b1-day30r-099",
+   "zh": "农村的空气比城市好得多。",
+   "pinyin": "Nóngcūn de kōngqì bǐ chéngshì hǎo de duō.",
+   "ar": "هوا الريف أحسن من المدينة بكتير",
+   "bytes": 27648
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "zh-b1-day30r-100",
+   "zh": "我喜欢农村的安静和自然。",
+   "pinyin": "Wǒ xǐhuān nóngcūn de ānjìng hé zìrán.",
+   "ar": "بحب هدوء الريف وطبيعته",
+   "bytes": 21888
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "zh-b1-day30r-101",
+   "zh": "每个地方都有自己的好处。",
+   "pinyin": "Měi ge dìfāng dōu yǒu zìjǐ de hǎochù.",
+   "ar": "كل مكان له مميزاته",
+   "bytes": 21312
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "zh-b1-day30r-102",
+   "zh": "很多年轻人去大城市工作。",
+   "pinyin": "Hěn duō niánqīngrén qù dàchéngshì gōngzuò.",
+   "ar": "شباب كتير بيروحوا مدن كبيرة يشتغلوا",
+   "bytes": 25344
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "zh-b1-day30r-103",
+   "zh": "第二十五天：历史和记忆。",
+   "pinyin": "Dì èrshíwǔ tiān: lìshǐ hé jìyì.",
+   "ar": "اليوم 25 : التاريخ والذاكرة",
+   "bytes": 32448
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "zh-b1-day30r-104",
+   "zh": "长城是世界上最有名的建筑之一。",
+   "pinyin": "Chángchéng shì shìjiè shàng zuì yǒumíng de jiànzhù zhīyī.",
+   "ar": "سور الصين من أشهر المباني في العالم",
+   "bytes": 27072
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "zh-b1-day30r-105",
+   "zh": "我们不应该忘记过去的教训。",
+   "pinyin": "Wǒmen bù yīnggāi wàngjì guòqù de jiàoxùn.",
+   "ar": "ما ينفعش ننسى دروس الماضي",
+   "bytes": 22464
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "zh-b1-day30r-106",
+   "zh": "他把自己的经历写成了一本书。",
+   "pinyin": "Tā bǎ zìjǐ de jīnglì xiěchéng le yì běnshū.",
+   "ar": "هو كتب تجربته في كتاب",
+   "bytes": 20544
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "zh-b1-day30r-107",
+   "zh": "我爷爷常常给我讲以前的故事。",
+   "pinyin": "Wǒ yéyé chángcháng gěi wǒ jiǎng yǐqián de gùshì.",
+   "ar": "جدي بيحكيلي قصص زمان",
+   "bytes": 25728
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "zh-b1-day30r-108",
+   "zh": "第二十六天：价值观和道德。",
+   "pinyin": "Dì èrshíliù tiān: jiàzhíguān hé dàodé.",
+   "ar": "اليوم 26 : القيم والأخلاق",
+   "bytes": 27072
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "zh-b1-day30r-109",
+   "zh": "做错了事，应该向别人道歉。",
+   "pinyin": "Zuòcuò le shì, yīnggāi xiàng biérén dàoqiàn.",
+   "ar": "لو غلطت، لازم تعتذر",
+   "bytes": 22848
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "zh-b1-day30r-110",
+   "zh": "不要因为别人穷就看不起他。",
+   "pinyin": "Búyào yīnwèi biérén qióng jiù kàn bùqǐ tā.",
+   "ar": "ما تحتقرش حد عشان فقير",
+   "bytes": 23424
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "zh-b1-day30r-111",
+   "zh": "好习惯要从小养成。",
+   "pinyin": "Hǎo xíguàn yào cóngxiǎo yǎngchéng.",
+   "ar": "العادات الكويسة بتتكوّن من الصغر",
+   "bytes": 22464
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "zh-b1-day30r-112",
+   "zh": "帮助别人，自己也会觉得快乐。",
+   "pinyin": "Bāngzhù biérén, zìjǐ yě huì juéde kuàilè.",
+   "ar": "لما بتساعد غيرك، بتحس بالسعادة",
+   "bytes": 26304
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "zh-b1-day30r-113",
+   "zh": "第二十七天：庆祝和组织。",
+   "pinyin": "Dì èrshíqī tiān: qìngzhù hé zǔzhī.",
+   "ar": "اليوم 27 : الاحتفالات والتنظيم",
+   "bytes": 25344
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "zh-b1-day30r-114",
+   "zh": "我已经把请帖发给大家了。",
+   "pinyin": "Wǒ yǐjīng bǎ qǐngtiě fāgěi dàjiā le.",
+   "ar": "بعتّ الدعوات للكل",
+   "bytes": 24192
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "zh-b1-day30r-115",
+   "zh": "春节的时候，全家人会一起吃饺子。",
+   "pinyin": "Chūnjié de shíhòu, quánjiārén huì yìqǐ chī jiǎozi.",
+   "ar": "في عيد الربيع العيلة كلها بتاكل دمبلنج مع بعض",
+   "bytes": 32064
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "zh-b1-day30r-116",
+   "zh": "谢谢你们来参加我的生日会！",
+   "pinyin": "Xièxie nǐmen lái cānjiā wǒ de shēngrìhuì!",
+   "ar": "شكراً إنكم جيتوا حفلة عيد ميلادي!",
+   "bytes": 19584
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "zh-b1-day30r-117",
+   "zh": "我们还需要买一些饮料和水果。",
+   "pinyin": "Wǒmen hái xūyào mǎi yìxiē yǐnliào hé shuǐguǒ.",
+   "ar": "لسه محتاجين نشتري مشروبات وفاكهة",
+   "bytes": 26304
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "zh-b1-day30r-118",
+   "zh": "第二十八天：梦想和目标。",
+   "pinyin": "Dì èrshíbā tiān: mèngxiǎng hé mùbiāo.",
+   "ar": "اليوم 28 : الأحلام والأهداف",
+   "bytes": 25728
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "zh-b1-day30r-119",
+   "zh": "我希望将来能成为一名老师。",
+   "pinyin": "Wǒ xīwàng jiānglái néng chéngwéi yì míng lǎoshī.",
+   "ar": "أتمنى في المستقبل أبقى مدرس",
+   "bytes": 21888
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "zh-b1-day30r-120",
+   "zh": "只要坚持，梦想就会变成现实。",
+   "pinyin": "Zhǐyào jiānchí, mèngxiǎng jiù huì biànchéng xiànshí.",
+   "ar": "طالما بتكمل، الحلم هيتحقق",
+   "bytes": 29952
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "zh-b1-day30r-121",
+   "zh": "你的目标是什么？",
+   "pinyin": "Nǐ de mùbiāo shì shénme?",
+   "ar": "إيه هدفك؟",
+   "bytes": 14208
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "zh-b1-day30r-122",
+   "zh": "遇到困难的时候，我从来不放弃。",
+   "pinyin": "Yùdào kùnnán de shíhòu, wǒ cóngláibù fàngqì.",
+   "ar": "لما بتقابلني صعوبات، عمري ما بستسلم",
+   "bytes": 25152
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "zh-b1-day30r-123",
+   "zh": "第二十九天：B1复习。",
+   "pinyin": "Dì èrshíjiǔ tiān: B1 fùxí.",
+   "ar": "اليوم 29 : مراجعة المستوى الثالث",
+   "bytes": 28992
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "zh-b1-day30r-124",
+   "zh": "虽然有点儿难，但是我很有兴趣。",
+   "pinyin": "Suīrán yǒudiǎnr nán, dànshì wǒ hěn yǒu xìngqù.",
+   "ar": "رغم إنها صعبة شوية، بس أنا مهتم",
+   "bytes": 27648
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "zh-b1-day30r-125",
+   "zh": "我的发音比以前好多了。",
+   "pinyin": "Wǒ de fāyīn bǐ yǐqián hǎoduō le.",
+   "ar": "نطقي أحسن من الأول بكتير",
+   "bytes": 19968
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "zh-b1-day30r-126",
+   "zh": "我相信自己一定能学好。",
+   "pinyin": "Wǒ xiāngxìn zìjǐ yídìng néng xuéhǎo.",
+   "ar": "أنا واثق إني هتعلم كويس",
+   "bytes": 21312
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "zh-b1-day30r-127",
+   "zh": "我把重要的句子都抄在本子上了。",
+   "pinyin": "Wǒ bǎ zhòngyào de jùzi dōu chāo zài běnzi shàng le.",
+   "ar": "كتبت الجمل المهمة في الكراس",
+   "bytes": 23424
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "zh-b1-day30r-128",
+   "zh": "完了。",
+   "pinyin": "Wán le.",
+   "ar": "كده خلصنا",
+   "bytes": 9024
+  }
+ ]
+}

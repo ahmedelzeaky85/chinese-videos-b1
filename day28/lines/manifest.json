@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "zh-b1-day28-s01",
+   "zh": "我从小就有一个梦想。",
+   "pinyin": "Wǒ cóngxiǎo jiù yǒu yì ge mèngxiǎng.",
+   "ar": "كان عندي حلم من وأنا صغير",
+   "bytes": 16512
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "zh-b1-day28-s02",
+   "zh": "我希望将来能成为一名老师。",
+   "pinyin": "Wǒ xīwàng jiānglái néng chéngwéi yì míng lǎoshī.",
+   "ar": "أتمنى في المستقبل أبقى مدرس",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "zh-b1-day28-s03",
+   "zh": "为了实现目标，我每天都努力学习。",
+   "pinyin": "Wèi le shíxiàn mùbiāo, wǒ měitiān dōu nǔlì xuéxí.",
+   "ar": "عشان أحقق هدفي، بذاكر بجد كل يوم",
+   "bytes": 30528
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "zh-b1-day28-s04",
+   "zh": "遇到困难的时候，我从来不放弃。",
+   "pinyin": "Yùdào kùnnán de shíhòu, wǒ cóngláibù fàngqì.",
+   "ar": "لما بتقابلني صعوبات، عمري ما بستسلم",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "zh-b1-day28-s05",
+   "zh": "明年我打算去中国留学。",
+   "pinyin": "Míngnián wǒ dǎsuàn qù Zhōngguó liúxué.",
+   "ar": "السنة الجاية ناوي أدرس في الصين",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "zh-b1-day28-s06",
+   "zh": "只要坚持，梦想就会变成现实。",
+   "pinyin": "Zhǐyào jiānchí, mèngxiǎng jiù huì biànchéng xiànshí.",
+   "ar": "طالما بتكمل، الحلم هيتحقق",
+   "bytes": 30144
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "zh-b1-day28-s07",
+   "zh": "我给自己定了一个五年的计划。",
+   "pinyin": "Wǒ gěi zìjǐ dìng le yì ge wǔnián de jìhuà.",
+   "ar": "حطيت لنفسي خطة لخمس سنين",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "zh-b1-day28-s08",
+   "zh": "成功不是一天就能得到的。",
+   "pinyin": "Chénggōng bú shì yì tiān jiù néng dedào de.",
+   "ar": "النجاح مش بيجي في يوم",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "zh-b1-day28-s09",
+   "zh": "你的目标是什么？",
+   "pinyin": "Nǐ de mùbiāo shì shénme?",
+   "ar": "إيه هدفك؟",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "zh-b1-day28-s10",
+   "zh": "我相信明天会更好。",
+   "pinyin": "Wǒ xiāngxìn míngtiān huì gèng hǎo.",
+   "ar": "أنا مؤمن إن بكرة أحسن",
+   "bytes": 20928
+  }
+ ]
+}

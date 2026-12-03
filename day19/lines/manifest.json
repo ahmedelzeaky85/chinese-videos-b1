@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "zh-b1-day19-s01",
+   "zh": "我在大学学习计算机。",
+   "pinyin": "Wǒ zài dàxué xuéxí jìsuànjī.",
+   "ar": "بدرس كمبيوتر في الجامعة",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "zh-b1-day19-s02",
+   "zh": "为了写论文，我看了很多资料。",
+   "pinyin": "Wèi le xiě lùnwén, wǒ kàn le hěn duō zīliào.",
+   "ar": "عشان أكتب البحث، قريت مصادر كتير",
+   "bytes": 23232
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "zh-b1-day19-s03",
+   "zh": "老师要求我们每周交一篇作文。",
+   "pinyin": "Lǎoshī yāoqiú wǒmen měi zhōu jiāo yì piān zuòwén.",
+   "ar": "المدرس طلب مننا مقال كل أسبوع",
+   "bytes": 27072
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "zh-b1-day19-s04",
+   "zh": "这个研究需要花很长时间。",
+   "pinyin": "Zhège yánjiū xūyào huā hěn cháng shíjiān.",
+   "ar": "البحث ده هياخد وقت طويل",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "zh-b1-day19-s05",
+   "zh": "下个月我要参加一个重要的考试。",
+   "pinyin": "Xià ge yuè wǒ yào cānjiā yì ge zhòngyào de kǎoshì.",
+   "ar": "الشهر الجاي عندي امتحان مهم",
+   "bytes": 26304
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "zh-b1-day19-s06",
+   "zh": "学习的时候不要一直看手机。",
+   "pinyin": "Xuéxí de shíhòu búyào yìzhí kàn shǒujī.",
+   "ar": "وأنت بتذاكر ما تفضلش تبص في الموبايل",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "zh-b1-day19-s07",
+   "zh": "图书馆里有很多有用的书。",
+   "pinyin": "Túshūguǎn lǐ yǒu hěn duō yǒuyòng de shū.",
+   "ar": "في المكتبة كتب مفيدة كتير",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "zh-b1-day19-s08",
+   "zh": "我们小组正在做一个调查。",
+   "pinyin": "Wǒmen xiǎozǔ zhèngzài zuò yì ge diàochá.",
+   "ar": "مجموعتنا بتعمل استبيان",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "zh-b1-day19-s09",
+   "zh": "他的成绩一直很好。",
+   "pinyin": "Tā de chéngjì yìzhí hěn hǎo.",
+   "ar": "درجاته كويسة على طول",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "zh-b1-day19-s10",
+   "zh": "学无止境。",
+   "pinyin": "Xuéwú zhǐjìng.",
+   "ar": "العلم ما لوش حدود",
+   "bytes": 13824
+  }
+ ]
+}

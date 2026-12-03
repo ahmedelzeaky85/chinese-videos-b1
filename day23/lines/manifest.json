@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "zh-b1-day23-s01",
+   "zh": "我小时候住在农村。",
+   "pinyin": "Wǒ xiǎoshíhòu zhù zài nóngcūn.",
+   "ar": "كنت ساكن في الريف وأنا صغير",
+   "bytes": 18624
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "zh-b1-day23-s02",
+   "zh": "农村的空气比城市好得多。",
+   "pinyin": "Nóngcūn de kōngqì bǐ chéngshì hǎo de duō.",
+   "ar": "هوا الريف أحسن من المدينة بكتير",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "zh-b1-day23-s03",
+   "zh": "城市里的工作机会比较多。",
+   "pinyin": "Chéngshì lǐ de gōngzuò jīhuì bǐjiào duō.",
+   "ar": "فرص الشغل في المدينة أكتر",
+   "bytes": 20544
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "zh-b1-day23-s04",
+   "zh": "很多年轻人去大城市工作。",
+   "pinyin": "Hěn duō niánqīngrén qù dàchéngshì gōngzuò.",
+   "ar": "شباب كتير بيروحوا مدن كبيرة يشتغلوا",
+   "bytes": 24768
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "zh-b1-day23-s05",
+   "zh": "在城市里，生活节奏很快。",
+   "pinyin": "Zài chéngshì lǐ, shēnghuó jiézòu hěn kuài.",
+   "ar": "في المدينة إيقاع الحياة سريع",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "zh-b1-day23-s06",
+   "zh": "我喜欢农村的安静和自然。",
+   "pinyin": "Wǒ xǐhuān nóngcūn de ānjìng hé zìrán.",
+   "ar": "بحب هدوء الريف وطبيعته",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "zh-b1-day23-s07",
+   "zh": "城市里的房子比农村贵多了。",
+   "pinyin": "Chéngshì lǐ de fángzi bǐ nóngcūn guìduō le.",
+   "ar": "البيوت في المدينة أغلى من الريف بكتير",
+   "bytes": 24192
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "zh-b1-day23-s08",
+   "zh": "周末我常常回老家看爸爸妈妈。",
+   "pinyin": "Zhōumò wǒ chángcháng huílǎojiā kàn bàbà māmā.",
+   "ar": "في الويك إند بروح بلدنا أشوف أهلي",
+   "bytes": 28608
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "zh-b1-day23-s09",
+   "zh": "每个地方都有自己的好处。",
+   "pinyin": "Měi ge dìfāng dōu yǒu zìjǐ de hǎochù.",
+   "ar": "كل مكان له مميزاته",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "zh-b1-day23-s10",
+   "zh": "你更喜欢住在哪里？",
+   "pinyin": "Nǐ gèng xǐhuān zhù zài nǎlǐ?",
+   "ar": "تفضل تعيش فين؟",
+   "bytes": 16512
+  }
+ ]
+}

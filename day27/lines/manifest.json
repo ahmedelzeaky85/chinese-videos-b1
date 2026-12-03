@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "zh-b1-day27-s01",
+   "zh": "下个星期是我的生日，我想开一个派对。",
+   "pinyin": "Xià ge xīngqī shì wǒ de shēngrì, wǒ xiǎngkāi yì ge pàiduì.",
+   "ar": "الأسبوع الجاي عيد ميلادي وعايز أعمل حفلة",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "zh-b1-day27-s02",
+   "zh": "我已经把请帖发给大家了。",
+   "pinyin": "Wǒ yǐjīng bǎ qǐngtiě fāgěi dàjiā le.",
+   "ar": "بعتّ الدعوات للكل",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "zh-b1-day27-s03",
+   "zh": "你可以帮我准备吃的东西吗？",
+   "pinyin": "Nǐ kěyǐ bāng wǒ zhǔnbèi chī de dōngxī ma?",
+   "ar": "ممكن تساعدني أجهز الأكل؟",
+   "bytes": 18048
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "zh-b1-day27-s04",
+   "zh": "我们还需要买一些饮料和水果。",
+   "pinyin": "Wǒmen hái xūyào mǎi yìxiē yǐnliào hé shuǐguǒ.",
+   "ar": "لسه محتاجين نشتري مشروبات وفاكهة",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "zh-b1-day27-s05",
+   "zh": "别忘了把房间布置得漂亮一点儿。",
+   "pinyin": "Biéwàng le bǎ fángjiān bùzhì de piàoliàng yìdiǎnr.",
+   "ar": "ما تنساش تزيّن الأوضة حلو",
+   "bytes": 21504
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "zh-b1-day27-s06",
+   "zh": "春节的时候，全家人会一起吃饺子。",
+   "pinyin": "Chūnjié de shíhòu, quánjiārén huì yìqǐ chī jiǎozi.",
+   "ar": "في عيد الربيع العيلة كلها بتاكل دمبلنج مع بعض",
+   "bytes": 29568
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "zh-b1-day27-s07",
+   "zh": "大家一边唱歌，一边跳舞。",
+   "pinyin": "Dàjiā yì biān chànggē, yì biān tiàowǔ.",
+   "ar": "الكل بيغني وبيرقص",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "zh-b1-day27-s08",
+   "zh": "晚会八点开始，十点结束。",
+   "pinyin": "Wǎnhuì bādiǎn kāishǐ, shídiǎn jiéshù.",
+   "ar": "الحفلة بتبدأ ثمانية وبتخلص عشرة",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "zh-b1-day27-s09",
+   "zh": "谢谢你们来参加我的生日会！",
+   "pinyin": "Xièxie nǐmen lái cānjiā wǒ de shēngrìhuì!",
+   "ar": "شكراً إنكم جيتوا حفلة عيد ميلادي!",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "zh-b1-day27-s10",
+   "zh": "今天过得真开心，我永远忘不了。",
+   "pinyin": "Jīntiān guòde zhēn kāixīn, wǒ yǒngyuǎn wàng bu liǎo.",
+   "ar": "النهارده كان ممتع جداً ومش هنساه",
+   "bytes": 27648
+  }
+ ]
+}

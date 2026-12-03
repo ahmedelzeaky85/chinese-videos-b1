@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "zh-b1-day29-s01",
+   "zh": "这个学期我学了很多新的语法。",
+   "pinyin": "Zhège xuéqī wǒ xué le hěn duō xīn de yǔfǎ.",
+   "ar": "الترم ده اتعلمت قواعد جديدة كتير",
+   "bytes": 24768
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "zh-b1-day29-s02",
+   "zh": "虽然有点儿难，但是我很有兴趣。",
+   "pinyin": "Suīrán yǒudiǎnr nán, dànshì wǒ hěn yǒu xìngqù.",
+   "ar": "رغم إنها صعبة شوية، بس أنا مهتم",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "zh-b1-day29-s03",
+   "zh": "我已经能用汉语表达自己的看法了。",
+   "pinyin": "Wǒ yǐjīng néng yòng hànyǔ biǎodá zìjǐ de kànfǎ le.",
+   "ar": "بقيت أقدر أعبر عن رأيي بالصيني",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "zh-b1-day29-s04",
+   "zh": "我把重要的句子都抄在本子上了。",
+   "pinyin": "Wǒ bǎ zhòngyào de jùzi dōu chāo zài běnzi shàng le.",
+   "ar": "كتبت الجمل المهمة في الكراس",
+   "bytes": 23808
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "zh-b1-day29-s05",
+   "zh": "如果每天复习，就不容易忘记。",
+   "pinyin": "Rúguǒ měitiān fùxí, jiù bù róngyì wàngjì.",
+   "ar": "لو راجعت كل يوم، مش هتنسى بسهولة",
+   "bytes": 23424
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "zh-b1-day29-s06",
+   "zh": "我的发音比以前好多了。",
+   "pinyin": "Wǒ de fāyīn bǐ yǐqián hǎoduō le.",
+   "ar": "نطقي أحسن من الأول بكتير",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "zh-b1-day29-s07",
+   "zh": "我不但会听，而且还会说。",
+   "pinyin": "Wǒ bùdàn huì tīng, érqiě hái huì shuō.",
+   "ar": "مش بس بفهم، كمان بتكلم",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "zh-b1-day29-s08",
+   "zh": "下一个级别的内容会更难。",
+   "pinyin": "Xià yì ge jíbié de nèiróng huì gèng nán.",
+   "ar": "محتوى المستوى الجاي هيبقى أصعب",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "zh-b1-day29-s09",
+   "zh": "我相信自己一定能学好。",
+   "pinyin": "Wǒ xiāngxìn zìjǐ yídìng néng xuéhǎo.",
+   "ar": "أنا واثق إني هتعلم كويس",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "zh-b1-day29-s10",
+   "zh": "谢谢你一直陪着我学习！",
+   "pinyin": "Xièxie nǐ yìzhí péi zhe wǒ xuéxí!",
+   "ar": "شكراً إنك معايا في التعلم!",
+   "bytes": 19392
+  }
+ ]
+}

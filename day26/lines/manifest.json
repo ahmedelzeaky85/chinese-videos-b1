@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "zh-b1-day26-s01",
+   "zh": "诚实是最重要的品质之一。",
+   "pinyin": "Chéngshí shì zuì zhòngyào de pǐnzhì zhīyī.",
+   "ar": "الأمانة من أهم الصفات",
+   "bytes": 27072
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "zh-b1-day26-s02",
+   "zh": "做错了事，应该向别人道歉。",
+   "pinyin": "Zuòcuò le shì, yīnggāi xiàng biérén dàoqiàn.",
+   "ar": "لو غلطت، لازم تعتذر",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "zh-b1-day26-s03",
+   "zh": "我们要尊敬老人，爱护孩子。",
+   "pinyin": "Wǒmen yào zūnjìng lǎorén, àihù háizi.",
+   "ar": "لازم نحترم كبار السن ونحمي الأطفال",
+   "bytes": 26112
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "zh-b1-day26-s04",
+   "zh": "帮助别人，自己也会觉得快乐。",
+   "pinyin": "Bāngzhù biérén, zìjǐ yě huì juéde kuàilè.",
+   "ar": "لما بتساعد غيرك، بتحس بالسعادة",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "zh-b1-day26-s05",
+   "zh": "他是一个很有责任心的人。",
+   "pinyin": "Tā shì yì ge hěn yǒu zérènxīn de rén.",
+   "ar": "هو شخص عنده إحساس بالمسؤولية",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "zh-b1-day26-s06",
+   "zh": "不要因为别人穷就看不起他。",
+   "pinyin": "Búyào yīnwèi biérén qióng jiù kàn bùqǐ tā.",
+   "ar": "ما تحتقرش حد عشان فقير",
+   "bytes": 23232
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "zh-b1-day26-s07",
+   "zh": "说话算话是做人的原则。",
+   "pinyin": "Shuōhuà suànhuà shì zuòrén de yuánzé.",
+   "ar": "الوفاء بالكلمة مبدأ في الحياة",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "zh-b1-day26-s08",
+   "zh": "每个人都有选择的自由。",
+   "pinyin": "Měi ge rén dōu yǒu xuǎnzé de zìyóu.",
+   "ar": "كل واحد عنده حرية الاختيار",
+   "bytes": 22464
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "zh-b1-day26-s09",
+   "zh": "好习惯要从小养成。",
+   "pinyin": "Hǎo xíguàn yào cóngxiǎo yǎngchéng.",
+   "ar": "العادات الكويسة بتتكوّن من الصغر",
+   "bytes": 21312
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "zh-b1-day26-s10",
+   "zh": "善良比聪明更重要。",
+   "pinyin": "Shànliáng bǐ cōngmíng gèng zhòngyào.",
+   "ar": "الطيبة أهم من الذكاء",
+   "bytes": 22848
+  }
+ ]
+}

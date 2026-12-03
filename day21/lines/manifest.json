@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "zh-b1-day21-s01",
+   "zh": "我每个月都会存一部分钱。",
+   "pinyin": "Wǒ měi ge yuè dōu huì cún yí bùfèn qián.",
+   "ar": "كل شهر بحوش جزء من الفلوس",
+   "bytes": 23808
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "zh-b1-day21-s02",
+   "zh": "你可以在手机上查余额。",
+   "pinyin": "Nǐ kěyǐ zài shǒujī shàngchá yúé.",
+   "ar": "تقدر تشوف رصيدك على الموبايل",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "zh-b1-day21-s03",
+   "zh": "我想申请一张信用卡。",
+   "pinyin": "Wǒ xiǎng shēnqǐng yì zhāng xìnyòngkǎ.",
+   "ar": "عايز أقدم على كارت ائتمان",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "zh-b1-day21-s04",
+   "zh": "这个月我花的钱太多了。",
+   "pinyin": "Zhège yuè wǒ huā de qián tài duō le.",
+   "ar": "صرفت فلوس كتير الشهر ده",
+   "bytes": 22848
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "zh-b1-day21-s05",
+   "zh": "银行的利息比去年低了。",
+   "pinyin": "Yínháng de lìxī bǐ qùnián dī le.",
+   "ar": "فايدة البنك أقل من السنة اللي فاتت",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "zh-b1-day21-s06",
+   "zh": "买房子需要很多钱。",
+   "pinyin": "Mǎi fángzi xūyào hěn duō qián.",
+   "ar": "شراء شقة محتاج فلوس كتير",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "zh-b1-day21-s07",
+   "zh": "我在做每月的预算。",
+   "pinyin": "Wǒ zài zuò měi yuè de yùsuàn.",
+   "ar": "بعمل ميزانية الشهر",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "zh-b1-day21-s08",
+   "zh": "他向朋友借了一些钱。",
+   "pinyin": "Tā xiàng péngyǒu jiè le yìxiē qián.",
+   "ar": "هو استلف شوية فلوس من صاحبه",
+   "bytes": 15744
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "zh-b1-day21-s09",
+   "zh": "请问汇率是多少？",
+   "pinyin": "Qǐngwèn huìlǜ shì duōshǎo?",
+   "ar": "لو سمحت، سعر الصرف كام؟",
+   "bytes": 16128
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "zh-b1-day21-s10",
+   "zh": "钱不是最重要的，但是没有钱不行。",
+   "pinyin": "Qián bú shì zuì zhòngyào de, dànshì méiyǒu qián bùxíng.",
+   "ar": "الفلوس مش أهم حاجة، بس مش ينفع من غيرها",
+   "bytes": 32832
+  }
+ ]
+}

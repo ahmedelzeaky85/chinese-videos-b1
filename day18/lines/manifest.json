@@ -1,0 +1,188 @@
+{
+ "level": "b1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "zh-b1-day18-s01",
+   "zh": "欧麦尔，你上个星期发生了什么有意思的事？",
+   "pinyin": "Ōumàiěr, nǐ shàng ge xīngqī fāshēng le shénme yǒuyìsi de shì?",
+   "ar": "عمر، إيه الحاجة الطريفة اللي حصلت الأسبوع اللي فات؟",
+   "bytes": 28608
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "zh-b1-day18-s02",
+   "zh": "那天早上我起得很晚。",
+   "pinyin": "Nàtiān zǎoshàng wǒ qǐ de hěn wǎn.",
+   "ar": "الصبح ده صحيت متأخر",
+   "bytes": 18624
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "zh-b1-day18-s03",
+   "zh": "然后呢？",
+   "pinyin": "Ránhòu ne?",
+   "ar": "وبعدين؟",
+   "bytes": 8448
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "zh-b1-day18-s04",
+   "zh": "我跑到车站的时候，车已经开走了。",
+   "pinyin": "Wǒ pǎo dào chēzhàn de shíhòu, chē yǐjīng kāizǒu le.",
+   "ar": "لما جريت للمحطة، العربية كانت مشيت",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "zh-b1-day18-s05",
+   "zh": "后来你怎么去公司的？",
+   "pinyin": "Hòulái nǐ zěnme qù gōngsī de?",
+   "ar": "بعدين رحت الشغل إزاي؟",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "zh-b1-day18-s06",
+   "zh": "后来我只好打车去公司。",
+   "pinyin": "Hòulái wǒ zhǐhǎo dǎchē qù gōngsī.",
+   "ar": "اضطريت آخد تاكسي",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "zh-b1-day18-s07",
+   "zh": "路上遇到什么事了吗？",
+   "pinyin": "Lùshàng yùdào shénme shì le ma?",
+   "ar": "حصل حاجة في الطريق؟",
+   "bytes": 17664
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "zh-b1-day18-s08",
+   "zh": "我遇到了一位老朋友，我们聊了很久，结果迟到了。",
+   "pinyin": "Wǒ yùdào le yí wèi lǎopéngyǒu, wǒmen liáo le hěn jiǔ, jiéguǒ chídào le.",
+   "ar": "قابلت صديق قديم واتكلمنا كتير وفي الآخر اتأخرت",
+   "bytes": 32832
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "zh-b1-day18-s09",
+   "zh": "老板怎么说？",
+   "pinyin": "Lǎobǎn zěnme shuō?",
+   "ar": "المدير قال إيه؟",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "zh-b1-day18-s10",
+   "zh": "老板看见我，什么也没说。原来他也刚到公司。",
+   "pinyin": "Lǎobǎn kànjiàn wǒ, shénme yě méi shuō. Yuánlái tā yě gāng dào gōngsī.",
+   "ar": "المدير شافني وما قالش حاجة. طلع هو كمان لسه واصل",
+   "bytes": 37632
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "zh-b1-day18-s11",
+   "zh": "哈哈，最后大家都笑了。",
+   "pinyin": "Hāhā, zuìhòu dàjiā dōu xiào le.",
+   "ar": "هههه في الآخر الكل ضحك",
+   "bytes": 23808
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "zh-b1-day18-s12",
+   "zh": "这件事我一直记得。",
+   "pinyin": "Zhèjiàn shì wǒ yìzhí jìde.",
+   "ar": "الموضوع ده فاكره لحد دلوقتي",
+   "bytes": 19008
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "zh-b1-day18-s13",
+   "zh": "我想订两张去上海的机票。",
+   "pinyin": "Wǒ xiǎngdìng liǎngzhāng qù shànghǎi de jīpiào.",
+   "ar": "عايزة أحجز تذكرتين لشنغهاي",
+   "bytes": 23808
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "zh-b1-day18-s14",
+   "zh": "请问有没有靠窗的座位？酒店包括早饭吗？",
+   "pinyin": "Qǐngwèn yǒu méiyǒu kàochuāng de zuòwèi? Jiǔdiàn bāokuò zǎofàn ma?",
+   "ar": "لو سمحت، في كرسي جنب الشباك؟ الفندق شامل الفطار؟",
+   "bytes": 40704
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "zh-b1-day18-s15",
+   "zh": "如果临时有事，可以取消吗？",
+   "pinyin": "Rúguǒ línshí yǒushì, kěyǐ qǔxiāo ma?",
+   "ar": "لو حصل ظرف، ممكن ألغي؟",
+   "bytes": 24384
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "zh-b1-day18-s16",
+   "zh": "可以。请把预订确认发到我的邮箱。",
+   "pinyin": "Kěyǐ. Qǐng bǎ yùdìng quèrèn fādào wǒ de yóuxiāng.",
+   "ar": "ممكن. من فضلك ابعت تأكيد الحجز على إيميلي",
+   "bytes": 27264
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "zh-b1-day18-s17",
+   "zh": "为了身体健康，我每天都运动。",
+   "pinyin": "Wèi le shēntǐ jiànkāng, wǒ měitiān dōu yùndòng.",
+   "ar": "عشان صحتي، بتمرن كل يوم",
+   "bytes": 22464
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "zh-b1-day18-s18",
+   "zh": "医生建议我少吃油腻的东西。",
+   "pinyin": "Yīshēng jiànyì wǒ shǎo chī yóunì de dōngxī.",
+   "ar": "الدكتور نصحني آكل دهون أقل",
+   "bytes": 23232
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "zh-b1-day18-s19",
+   "zh": "健康比什么都重要。",
+   "pinyin": "Jiànkāng bǐ shénme dōu zhòngyào.",
+   "ar": "الصحة أهم من أي حاجة",
+   "bytes": 19584
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "zh-b1-day18-s20",
+   "zh": "你说得对，我们每个星期都去跑步吧。",
+   "pinyin": "Nǐ shuō de duì, wǒmen měi ge xīngqī dōu qù pǎobù ba.",
+   "ar": "عندك حق، نجري كل أسبوع",
+   "bytes": 29952
+  }
+ ]
+}

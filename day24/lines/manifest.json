@@ -1,0 +1,188 @@
+{
+ "level": "b1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "zh-b1-day24-s01",
+   "zh": "欧麦尔，这是我见过的最漂亮的城市。",
+   "pinyin": "Ōumàiěr, zhè shì wǒ jiàn guò de zuì piàoliàng de chéngshì.",
+   "ar": "عمر، دي أجمل مدينة شفتها",
+   "bytes": 32832
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "zh-b1-day24-s02",
+   "zh": "今年夏天比去年热多了。",
+   "pinyin": "Jīnnián xiàtiān bǐ qùnián rèduō le.",
+   "ar": "صيف السنة دي أسخن من اللي فات بكتير",
+   "bytes": 24192
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "zh-b1-day24-s03",
+   "zh": "她的汉语说得跟中国人一样好。",
+   "pinyin": "Tā de hànyǔ shuō de gēn Zhōngguó rén yíyàng hǎo.",
+   "ar": "هي بتتكلم صيني كويس زي الصينيين",
+   "bytes": 26688
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "zh-b1-day24-s04",
+   "zh": "越往北走，天气越冷。",
+   "pinyin": "Yuè wǎngběizǒu, tiānqì yuèlěng.",
+   "ar": "كل ما تروح شمال، الجو يبقى أبرد",
+   "bytes": 21504
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "zh-b1-day24-s05",
+   "zh": "千里之行，始于足下。你准备好了吗？",
+   "pinyin": "Qiānlǐ zhī xíng, shǐ yú zúxià. Nǐ zhǔnbèi hǎo le ma?",
+   "ar": "رحلة الألف ميل تبدأ بخطوة. جاهز؟",
+   "bytes": 33024
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "zh-b1-day24-s06",
+   "zh": "别着急，慢慢来。",
+   "pinyin": "Biézháojí, mànmànlái.",
+   "ar": "ما تستعجلش، براحة",
+   "bytes": 17472
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "zh-b1-day24-s07",
+   "zh": "请把报告在星期五以前发给我。",
+   "pinyin": "Qǐng bǎ bàogào zài xīngqīwǔ yǐqián fāgěi wǒ.",
+   "ar": "من فضلك ابعتلي التقرير قبل الجمعة",
+   "bytes": 23808
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "zh-b1-day24-s08",
+   "zh": "关于这个项目，我有一个建议。",
+   "pinyin": "Guānyú zhège xiàngmù, wǒ yǒu yì ge jiànyì.",
+   "ar": "بخصوص المشروع ده، عندي اقتراح",
+   "bytes": 23424
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "zh-b1-day24-s09",
+   "zh": "如果遇到问题，请随时联系我。",
+   "pinyin": "Rúguǒ yùdào wèntí, qǐng suíshí liánxì wǒ.",
+   "ar": "لو قابلتك مشكلة، كلمني في أي وقت",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "zh-b1-day24-s10",
+   "zh": "谢谢大家的支持和帮助。",
+   "pinyin": "Xièxie dàjiā de zhīchí hé bāngzhù.",
+   "ar": "شكراً للكل على الدعم والمساعدة",
+   "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "zh-b1-day24-s11",
+   "zh": "我对中国的传统文化很感兴趣。",
+   "pinyin": "Wǒ duì Zhōngguó de chuántǒng wénhuà hěn gǎnxìngqù.",
+   "ar": "أنا مهتمة بالثقافة الصينية التقليدية",
+   "bytes": 24384
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "zh-b1-day24-s12",
+   "zh": "这个周末有一场音乐会，我们一起去吧。",
+   "pinyin": "Zhège zhōumò yǒu yì chǎng yīnyuèhuì, wǒmen yìqǐ qù ba.",
+   "ar": "في الويك إند ده حفلة موسيقية، نروح مع بعض",
+   "bytes": 24192
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "zh-b1-day24-s13",
+   "zh": "保护环境是每个人的责任。",
+   "pinyin": "Bǎohù huánjìng shì měi ge rén de zérèn.",
+   "ar": "حماية البيئة مسؤولية كل واحد",
+   "bytes": 20928
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "zh-b1-day24-s14",
+   "zh": "出门的时候，我尽量坐公共交通。",
+   "pinyin": "Chūmén de shíhòu, wǒ jǐnliàng zuò gōnggòng jiāotōng.",
+   "ar": "لما بخرج، بحاول أركب مواصلات عامة",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "zh-b1-day24-s15",
+   "zh": "我每个月都会存一部分钱。",
+   "pinyin": "Wǒ měi ge yuè dōu huì cún yí bùfèn qián.",
+   "ar": "كل شهر بحوش جزء من الفلوس",
+   "bytes": 19584
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "zh-b1-day24-s16",
+   "zh": "好朋友应该互相信任。",
+   "pinyin": "Hǎo péngyǒu yīnggāi hùxiāng xìnrèn.",
+   "ar": "الأصدقاء الأوفياء لازم يثقوا في بعض",
+   "bytes": 20352
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "zh-b1-day24-s17",
+   "zh": "我希望将来能成为一名老师。",
+   "pinyin": "Wǒ xīwàng jiānglái néng chéngwéi yì míng lǎoshī.",
+   "ar": "أتمنى في المستقبل أبقى مدرسة",
+   "bytes": 23808
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "zh-b1-day24-s18",
+   "zh": "只要坚持，梦想就会变成现实。",
+   "pinyin": "Zhǐyào jiānchí, mèngxiǎng jiù huì biànchéng xiànshí.",
+   "ar": "طالما بتكمل، الحلم هيتحقق",
+   "bytes": 30912
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "zh-b1-day24-s19",
+   "zh": "为了实现目标，我每天都努力学习。",
+   "pinyin": "Wèi le shíxiàn mùbiāo, wǒ měitiān dōu nǔlì xuéxí.",
+   "ar": "عشان أحقق هدفي، بذاكر بجد كل يوم",
+   "bytes": 30912
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "zh-b1-day24-s20",
+   "zh": "我相信明天会更好。",
+   "pinyin": "Wǒ xiāngxìn míngtiān huì gèng hǎo.",
+   "ar": "أنا مؤمن إن بكرة أحسن",
+   "bytes": 19392
+  }
+ ]
+}

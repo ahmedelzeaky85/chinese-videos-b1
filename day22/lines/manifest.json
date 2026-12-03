@@ -1,0 +1,98 @@
+{
+ "level": "b1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "zh-b1-day22-s01",
+   "zh": "好朋友应该互相信任。",
+   "pinyin": "Hǎo péngyǒu yīnggāi hùxiāng xìnrèn.",
+   "ar": "الأصدقاء الأوفياء لازم يثقوا في بعض",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "zh-b1-day22-s02",
+   "zh": "我们已经认识十年了。",
+   "pinyin": "Wǒmen yǐjīng rènshí shínián le.",
+   "ar": "إحنا نعرف بعض من عشر سنين",
+   "bytes": 16512
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "zh-b1-day22-s03",
+   "zh": "他总是在我需要的时候帮助我。",
+   "pinyin": "Tā zǒngshì zài wǒ xūyào de shíhòu bāngzhù wǒ.",
+   "ar": "هو دايماً بيساعدني لما بحتاج",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "zh-b1-day22-s04",
+   "zh": "有时候朋友之间也会有矛盾。",
+   "pinyin": "Yǒushíhòu péngyǒu zhījiān yě huì yǒu máodùn.",
+   "ar": "أحياناً بتحصل خلافات بين الأصدقاء",
+   "bytes": 27072
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "zh-b1-day22-s05",
+   "zh": "遇到问题，最好直接说出来。",
+   "pinyin": "Yùdào wèntí, zuìhǎo zhíjiē shuō chūlái.",
+   "ar": "لو حصلت مشكلة، الأحسن تقولها مباشرة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "zh-b1-day22-s06",
+   "zh": "她是一个很会照顾别人的人。",
+   "pinyin": "Tā shì yì ge hěn huì zhàogù biérén de rén.",
+   "ar": "هي شخص بيعرف يراعي الناس",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "zh-b1-day22-s07",
+   "zh": "我们虽然住得很远，但是经常联系。",
+   "pinyin": "Wǒmen suīrán zhù de hěn yuǎn, dànshì jīngcháng liánxì.",
+   "ar": "رغم إننا ساكنين بعيد، بنتواصل كتير",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "zh-b1-day22-s08",
+   "zh": "真正的朋友不会忘记你。",
+   "pinyin": "Zhēnzhèng de péngyǒu bú huì wàngjì nǐ.",
+   "ar": "الصديق الحقيقي ما بينساكش",
+   "bytes": 20352
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "zh-b1-day22-s09",
+   "zh": "我很珍惜我们的友谊。",
+   "pinyin": "Wǒ hěn zhēnxī wǒmen de yǒuyì.",
+   "ar": "أنا بقدّر صداقتنا",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "zh-b1-day22-s10",
+   "zh": "朋友多了，路好走。",
+   "pinyin": "Péngyǒu duō le, lù hǎo zǒu.",
+   "ar": "كل ما أصدقاؤك كتروا، الطريق يسهل",
+   "bytes": 21312
+  }
+ ]
+}
